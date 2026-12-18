@@ -27,7 +27,7 @@ function updateLyrics() {
 }
 
 // Mulai lagu di menit 3:10 (bagian reff akhir Kasih Putih), cukup sekali saja
-var START_TIME = 190; // 3 menit 10 detik
+var START_TIME = 188; // 3 menit 10 detik
 var sudahMulai = false;
 audio.addEventListener("play", function() {
   if (!sudahMulai) {
